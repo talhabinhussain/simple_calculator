@@ -1,4 +1,4 @@
-# A basic Python calculator using  Gemini CLI
+# A basic Python calculator using Gemini CLI
 
 ## simple_calculator.py
 
